@@ -1,0 +1,16 @@
+{
+  "today": "2026-11-30",
+  "expiry_alarm_wired": false,
+  "certs": [
+    {"name": "api-gateway-cert", "not_after": "2026-11-12",
+     "attached_to": ["prod-apigw-https"], "renews_automatically": false},
+    {"name": "shop-tls", "not_after": "2026-12-08",
+     "attached_to": ["shop-lb-listener-443"], "renews_automatically": false},
+    {"name": "docs-tls", "not_after": "2026-12-25",
+     "attached_to": ["docs-lb-listener-443"], "renews_automatically": false},
+    {"name": "internal-ca-bundle", "not_after": "2031-05-01",
+     "attached_to": ["vault-client"], "renews_automatically": true},
+    {"name": "old-sandbox-cert", "not_after": "2027-01-15",
+     "attached_to": [], "renews_automatically": false}
+  ]
+}
